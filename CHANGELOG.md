@@ -2,6 +2,9 @@
 
 This file is used to list changes made in each version (>= 2.11.0) of the newrelic cookbook.
 
+## v2.45.7
+- download APT/YUM key and package repository over HTTPS
+
 ## v2.45.6
 - update install command to not break on non-ARM architectures
 
@@ -27,15 +30,15 @@ This file is used to list changes made in each version (>= 2.11.0) of the newrel
 - OS refresh
 - remove dependency on archived/deprecated poise cookbook(s)
 
-## v2.43.0
+## v2.43.0
 - lazy evaluation of default properties in yml.rb
 
-## v2.42.0
+## v2.42.0
 - adds PHP agent version attribute to allow pinning the version
 - fixed PHP agent distributed tracing
 - Ubuntu 20.04 support
 
-## v2.41.0
+## v2.41.0
 - add distributed tracing to php agent resource
 
 ## v2.40.5
@@ -86,13 +89,13 @@ This file is used to list changes made in each version (>= 2.11.0) of the newrel
 - repository attribute for java agent download
 - multiple application names for Windows
 
-## v2.35.1
+## v2.35.1
 - fix Travis CI build
 
 ## v2.35.0
 - add error_collector_ignore_classes attribute for java_agent
 
-## v2.34.0
+## v2.34.0
 - allow custom attributes for infrastructure agent
 
 ## v2.33.0
@@ -110,24 +113,24 @@ This file is used to list changes made in each version (>= 2.11.0) of the newrel
 - download server monitor msi over https
 - ChefSpec update(s) - version bumps
 
-## v2.31.0
+## v2.31.0
 - write infrastructure license before package
 - set service provisioner to Upstart for ubuntu < 16.04
 - bump Chef version in README (caused by poise-python dependency)
 - ChefSpec fix(es) - String (or Array) key on apt_repository is treated as Array upon inspection
 - FoodCritic fix(es) - FC028: Incorrect #platform? usage
 
-## v2.30.0
+## v2.30.0
 - logic for repository proxy for RHEL
 - support for Amazon Linux in Chef 13
 
-## v2.29.0
+## v2.29.0
 - implementation of the New Relic Infrastructure Agent
 
-## v2.28.1
+## v2.28.1
 - addition of CHANGELOG entry for version 2.28.0
 
-## v2.28.0
+## v2.28.0
 - addition of ssl verify on yum_repository for those that have a mirror yum repo with a self-signed certificate
 
 ## v2.27.1
