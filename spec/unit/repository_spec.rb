@@ -10,10 +10,10 @@ describe 'newrelic::repository' do
 
     it 'installs the New Relic apt repository' do
       expect(chef_run).to add_apt_repository('newrelic').with(
-        uri: 'http://download.newrelic.com/debian/',
+        uri: 'https://download.newrelic.com/debian/',
         distribution: 'newrelic',
         components: ['non-free'],
-        key: ['http://download.newrelic.com/548C16BF.gpg']
+        key: ['https://download.newrelic.com/548C16BF.gpg']
       )
     end
   end
@@ -23,10 +23,10 @@ describe 'newrelic::repository' do
 
     it 'installs the New Relic apt repository' do
       expect(chef_run).to add_apt_repository('newrelic').with(
-        uri: 'http://download.newrelic.com/debian/',
+        uri: 'https://download.newrelic.com/debian/',
         distribution: 'newrelic',
         components: ['non-free'],
-        key: ['http://download.newrelic.com/548C16BF.gpg']
+        key: ['https://download.newrelic.com/548C16BF.gpg']
       )
     end
   end
@@ -37,8 +37,8 @@ describe 'newrelic::repository' do
     it 'installs the New Relic yum repository' do
       expect(chef_run).to create_yum_repository('newrelic').with(
         description: 'New Relic packages for Enterprise Linux 5 - $basearch',
-        baseurl: 'http://download.newrelic.com/pub/newrelic/el5/$basearch/',
-        gpgkey: 'http://download.newrelic.com/548C16BF.gpg'
+        baseurl: 'https://download.newrelic.com/pub/newrelic/el5/$basearch/',
+        gpgkey: 'https://download.newrelic.com/548C16BF.gpg'
       )
     end
   end
@@ -49,8 +49,8 @@ describe 'newrelic::repository' do
     it 'installs the New Relic yum repository' do
       expect(chef_run).to create_yum_repository('newrelic').with(
         description: 'New Relic packages for Enterprise Linux 5 - $basearch',
-        baseurl: 'http://download.newrelic.com/pub/newrelic/el5/$basearch/',
-        gpgkey: 'http://download.newrelic.com/548C16BF.gpg'
+        baseurl: 'https://download.newrelic.com/pub/newrelic/el5/$basearch/',
+        gpgkey: 'https://download.newrelic.com/548C16BF.gpg'
       )
     end
   end
